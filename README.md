@@ -1,6 +1,6 @@
 # Lime Feature Flags Registry
 
-*Last updated: 2026-12-02 00:27 UTC &nbsp;·&nbsp; 128 flags tracked*
+*Last updated: 2026-12-03 00:30 UTC &nbsp;·&nbsp; 129 flags tracked*
 
 Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-registry/)** to see exactly which flags apply to your installation.
 
@@ -32,6 +32,7 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `useLimeMarketing` | lime-crm 2.1127.0 | false | — |
 | `useLimeQueryBuilderGuiMode` | lime-crm 2.1169.0 | true | — |
 | `useMcpServer` | lime-crm 3.34.0 | false | — |
+| `useMcpWriteTools` | lime-crm 3.172.0 | false | — |
 | `useMinimizeButton` | lime-crm 2.766.1 | false | — |
 | `useNestedTabRelations` | lime-crm 2.1237.0 | true | lime-crm 3.84.0 |
 | `useNewAdmin` | lime-crm 2.811.0 | false | — |
