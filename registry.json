@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T00:30:21Z",
+  "generated_at": "2026-12-04T00:31:37Z",
   "sources": [
     "Lundalogik/lime-crm",
     "Lundalogik/lime-webclient"
   ],
   "suggested_versions": [],
   "incremental_state": {
-    "last_processed_webclient_version": "46.2229.0",
+    "last_processed_webclient_version": "46.2234.0",
     "features_snapshot": {
       "disable_salespipe": false,
       "useHasmanyAggregates": true,
@@ -23,28 +23,27 @@
       "useRedisConfigCache": true,
       "useNewQuickFilter": true,
       "useGlobalAiChat": true,
-      "useGlobalAiChatFeedback": false,
-      "useNewGlobalAiChat": false,
-      "useAiChatSessions": true,
-      "useAiPromptCaching": true,
       "useAi": true,
       "useOfficeFilePreview": true,
       "useLimeQueryBuilderGuiMode": true,
       "limepkgEmailEnableMessageIdIdentification": true,
-      "useAiChatDevMode": false,
       "useMcpServer": false,
       "useMcpWriteTools": false,
       "usePublishFilterSet": true,
       "useRuleVisibility": false,
       "useNestedTabRelations": true,
       "useTodoActivitiesRelatedHistory": false,
+      "useNewLimelTable": false,
       "useGlobalAiChatFunctionTools": false,
-      "manyToManyRelations": false,
-      "useCheckFileContentMatchesExtension": false,
-      "useShareFiles": false,
-      "useLimeMarketing": false,
+      "useAiPromptCaching": false,
       "useProblemCenter": false,
-      "useDeferredTotals": false
+      "useShareFiles": false,
+      "useAiChatSessions": false,
+      "manyToManyRelations": false,
+      "useLimeMarketing": false,
+      "useDeferredTotals": false,
+      "useCheckFileContentMatchesExtension": false,
+      "useGlobalAiChatFeedback": false
     }
   },
   "flags": {
@@ -2686,17 +2685,23 @@
       ]
     },
     "useAiChatDevMode": {
-      "status": "active",
-      "current_default": false,
+      "status": "removed",
+      "current_default": null,
       "added_in": {
         "lime_crm": "3.8.0"
       },
       "default_true_since": {},
-      "removed_in": {},
+      "removed_in": {
+        "lime_crm": "3.174.0"
+      },
       "history": [
         {
           "event": "added",
           "lime_crm": "3.8.0"
+        },
+        {
+          "event": "removed",
+          "lime_crm": "3.174.0"
         }
       ]
     },
@@ -2759,7 +2764,7 @@
     },
     "useAiPromptCaching": {
       "status": "active",
-      "current_default": true,
+      "current_default": false,
       "added_in": {
         "lime_crm": "3.45.0"
       },
@@ -2795,7 +2800,7 @@
     },
     "useAiChatSessions": {
       "status": "active",
-      "current_default": true,
+      "current_default": false,
       "added_in": {
         "lime_crm": "3.63.0"
       },
@@ -2845,17 +2850,23 @@
       ]
     },
     "useNewGlobalAiChat": {
-      "status": "active",
-      "current_default": false,
+      "status": "removed",
+      "current_default": null,
       "added_in": {
         "lime_crm": "3.131.0"
       },
       "default_true_since": {},
-      "removed_in": {},
+      "removed_in": {
+        "lime_crm": "3.174.0"
+      },
       "history": [
         {
           "event": "added",
           "lime_crm": "3.131.0"
+        },
+        {
+          "event": "removed",
+          "lime_crm": "3.174.0"
         }
       ]
     },
@@ -2886,6 +2897,21 @@
         {
           "event": "added",
           "lime_crm": "3.172.0"
+        }
+      ]
+    },
+    "useNewLimelTable": {
+      "status": "active",
+      "current_default": false,
+      "added_in": {
+        "lime_crm": "3.174.0"
+      },
+      "default_true_since": {},
+      "removed_in": {},
+      "history": [
+        {
+          "event": "added",
+          "lime_crm": "3.174.0"
         }
       ]
     }

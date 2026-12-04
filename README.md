@@ -1,6 +1,6 @@
 # Lime Feature Flags Registry
 
-*Last updated: 2026-12-03 00:30 UTC &nbsp;·&nbsp; 129 flags tracked*
+*Last updated: 2026-12-04 00:31 UTC &nbsp;·&nbsp; 130 flags tracked*
 
 Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-registry/)** to see exactly which flags apply to your installation.
 
@@ -16,9 +16,8 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `useActivitityFileUploads` | — | true | lime-crm 2.842.0 |
 | `useActivityFileUploads` | lime-crm 2.800.0 | true | lime-crm 2.842.0 |
 | `useAi` | lime-crm 2.1167.0 | true | — |
-| `useAiChatDevMode` | lime-crm 3.8.0 | false | — |
-| `useAiChatSessions` | lime-crm 3.63.0 | true | lime-crm 3.107.0 |
-| `useAiPromptCaching` | lime-crm 3.45.0 | true | lime-crm 3.109.0 |
+| `useAiChatSessions` | lime-crm 3.63.0 | false | lime-crm 3.107.0 |
+| `useAiPromptCaching` | lime-crm 3.45.0 | false | lime-crm 3.109.0 |
 | `useAssign` | lime-crm 2.965.0 | true | lime-crm 2.1036.1 |
 | `useCheckFileContentMatchesExtension` | lime-crm 2.1133.0 | false | — |
 | `useClientRequestCache` | lime-crm 2.766.1 | false | — |
@@ -36,8 +35,8 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `useMinimizeButton` | lime-crm 2.766.1 | false | — |
 | `useNestedTabRelations` | lime-crm 2.1237.0 | true | lime-crm 3.84.0 |
 | `useNewAdmin` | lime-crm 2.811.0 | false | — |
-| `useNewGlobalAiChat` | lime-crm 3.131.0 | false | — |
 | `useNewInfoTiles` | lime-crm 2.895.0 | true | lime-crm 2.929.0 |
+| `useNewLimelTable` | lime-crm 3.174.0 | false | — |
 | `useNewQuickFilter` | lime-crm 2.1153.0 | true | lime-crm 3.94.0 |
 | `useNotificationBundles` | lime-crm 3.140.0 | false | — |
 | `useNotifications` | lime-crm 2.898.0 | true | lime-crm 2.1036.1 |
@@ -105,6 +104,7 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `transaction_id` | — | lime-crm 2.1195.0 |
 | `type` | — | lime-crm 2.1097.0 |
 | `useAiChat` | lime-crm 2.1036.1 | lime-crm 3.96.0 |
+| `useAiChatDevMode` | lime-crm 3.8.0 | lime-crm 3.174.0 |
 | `useBowser` | lime-crm 2.844.0 | lime-crm 3.29.0 |
 | `useBowserMenu` | — | lime-crm 2.974.0 |
 | `useChangeLog` | lime-crm 2.1014.0 | lime-crm 2.1088.0 |
@@ -124,6 +124,7 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `useMovedTabs` | lime-crm 2.798.0 | lime-crm 2.1018.0 |
 | `useNewCard` | lime-crm 2.197.1 | lime-crm 2.766.1 |
 | `useNewDesign` | lime-crm 2.93.1 | lime-crm 2.766.1 |
+| `useNewGlobalAiChat` | lime-crm 3.131.0 | lime-crm 3.174.0 |
 | `useNewLayoutResponseStructure` | lime-crm 2.1020.0 | lime-crm 2.1184.0 |
 | `useNewLimeElements` | lime-crm 2.231.1 | lime-crm 2.766.1 |
 | `useNewLimeObjectDialog` | lime-crm 2.231.1 | lime-crm 2.766.1 |
