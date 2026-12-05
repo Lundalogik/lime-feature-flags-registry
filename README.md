@@ -1,6 +1,6 @@
 # Lime Feature Flags Registry
 
-*Last updated: 2026-12-04 00:31 UTC &nbsp;·&nbsp; 130 flags tracked*
+*Last updated: 2026-12-05 00:21 UTC &nbsp;·&nbsp; 130 flags tracked*
 
 Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-registry/)** to see exactly which flags apply to your installation.
 
@@ -16,16 +16,12 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `useActivitityFileUploads` | — | true | lime-crm 2.842.0 |
 | `useActivityFileUploads` | lime-crm 2.800.0 | true | lime-crm 2.842.0 |
 | `useAi` | lime-crm 2.1167.0 | true | — |
-| `useAiChatSessions` | lime-crm 3.63.0 | false | lime-crm 3.107.0 |
-| `useAiPromptCaching` | lime-crm 3.45.0 | false | lime-crm 3.109.0 |
 | `useAssign` | lime-crm 2.965.0 | true | lime-crm 2.1036.1 |
 | `useCheckFileContentMatchesExtension` | lime-crm 2.1133.0 | false | — |
 | `useClientRequestCache` | lime-crm 2.766.1 | false | — |
 | `useDeferredTotals` | lime-crm 3.44.0 | false | — |
 | `useFollowObject` | lime-crm 2.980.0 | true | lime-crm 2.1036.1 |
 | `useGlobalAiChat` | lime-crm 2.1178.1 | true | lime-crm 3.134.0 |
-| `useGlobalAiChatFeedback` | lime-crm 3.116.0 | false | — |
-| `useGlobalAiChatFunctionTools` | lime-crm 3.60.0 | false | — |
 | `useHasmanyAggregates` | lime-crm 2.766.1 | true | — |
 | `useIdDefaultSortOrder` | — | true | lime-crm 2.829.0 |
 | `useLimeMarketing` | lime-crm 2.1127.0 | false | — |
@@ -105,6 +101,8 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `type` | — | lime-crm 2.1097.0 |
 | `useAiChat` | lime-crm 2.1036.1 | lime-crm 3.96.0 |
 | `useAiChatDevMode` | lime-crm 3.8.0 | lime-crm 3.174.0 |
+| `useAiChatSessions` | lime-crm 3.63.0 | lime-crm 3.175.0 |
+| `useAiPromptCaching` | lime-crm 3.45.0 | lime-crm 3.175.0 |
 | `useBowser` | lime-crm 2.844.0 | lime-crm 3.29.0 |
 | `useBowserMenu` | — | lime-crm 2.974.0 |
 | `useChangeLog` | lime-crm 2.1014.0 | lime-crm 2.1088.0 |
@@ -114,6 +112,8 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `useDynamicStaticFiles` | lime-crm 2.827.0 | lime-crm 2.1191.0 |
 | `useFeed` | lime-crm 2.766.1 | lime-crm 2.1018.0 |
 | `useFileViewer` | lime-crm 2.766.1 | lime-crm 2.1117.0 |
+| `useGlobalAiChatFeedback` | lime-crm 3.116.0 | lime-crm 3.175.0 |
+| `useGlobalAiChatFunctionTools` | lime-crm 3.60.0 | lime-crm 3.175.0 |
 | `useHotkeys` | lime-crm 2.259.1 | lime-crm 2.766.1 |
 | `useIdDefaultSorting` | lime-crm 2.802.0 | lime-crm 3.113.0 |
 | `useJeopardyFilter` | lime-crm 2.1016.0 | lime-crm 3.24.0 |
