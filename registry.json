@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T00:24:44Z",
+  "generated_at": "2026-12-12T00:24:32Z",
   "sources": [
     "Lundalogik/lime-crm",
     "Lundalogik/lime-webclient"
   ],
   "suggested_versions": [],
   "incremental_state": {
-    "last_processed_webclient_version": "46.2244.1",
+    "last_processed_webclient_version": "46.2246.1",
     "features_snapshot": {
       "disable_salespipe": false,
       "useHasmanyAggregates": true,
@@ -34,12 +34,12 @@
       "useNestedTabRelations": true,
       "useTodoActivitiesRelatedHistory": false,
       "useNewLimelTable": false,
+      "useCheckFileContentMatchesExtension": false,
       "manyToManyRelations": false,
-      "useProblemCenter": false,
       "useLimeMarketing": false,
+      "useProblemCenter": false,
       "useDeferredTotals": false,
-      "useShareFiles": false,
-      "useCheckFileContentMatchesExtension": false
+      "useShareFiles": false
     }
   },
   "flags": {
