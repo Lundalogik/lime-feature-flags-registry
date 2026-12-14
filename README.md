@@ -1,6 +1,6 @@
 # Lime Feature Flags Registry
 
-*Last updated: 2026-12-13 00:27 UTC &nbsp;·&nbsp; 130 flags tracked*
+*Last updated: 2026-12-14 00:27 UTC &nbsp;·&nbsp; 130 flags tracked*
 
 Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-registry/)** to see exactly which flags apply to your installation.
 
