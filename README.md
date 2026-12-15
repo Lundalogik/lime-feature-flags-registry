@@ -1,6 +1,6 @@
 # Lime Feature Flags Registry
 
-*Last updated: 2026-12-14 00:27 UTC &nbsp;·&nbsp; 130 flags tracked*
+*Last updated: 2026-12-15 00:25 UTC &nbsp;·&nbsp; 131 flags tracked*
 
 Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-registry/)** to see exactly which flags apply to your installation.
 
@@ -20,6 +20,7 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 | `useCheckFileContentMatchesExtension` | lime-crm 2.1133.0 | false | — |
 | `useClientRequestCache` | lime-crm 2.766.1 | false | — |
 | `useDeferredTotals` | lime-crm 3.44.0 | false | — |
+| `useFilterBuilder` | lime-crm 3.184.0 | false | — |
 | `useFollowObject` | lime-crm 2.980.0 | true | lime-crm 2.1036.1 |
 | `useGlobalAiChat` | lime-crm 2.1178.1 | true | lime-crm 3.134.0 |
 | `useHasmanyAggregates` | lime-crm 2.766.1 | true | — |
