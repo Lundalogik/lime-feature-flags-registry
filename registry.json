@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T00:25:19Z",
+  "generated_at": "2026-12-16T00:22:34Z",
   "sources": [
     "Lundalogik/lime-crm",
     "Lundalogik/lime-webclient"
   ],
   "suggested_versions": [],
   "incremental_state": {
-    "last_processed_webclient_version": "46.2247.0",
+    "last_processed_webclient_version": "46.2248.0",
     "features_snapshot": {
       "disable_salespipe": false,
       "useHasmanyAggregates": true,
@@ -27,6 +27,7 @@
       "useOfficeFilePreview": true,
       "useLimeQueryBuilderGuiMode": true,
       "limepkgEmailEnableMessageIdIdentification": true,
+      "limepkgEmailUseNewMessageImport": true,
       "useMcpServer": false,
       "useMcpWriteTools": false,
       "usePublishFilterSet": true,
@@ -35,12 +36,12 @@
       "useTodoActivitiesRelatedHistory": false,
       "useNewLimelTable": false,
       "useFilterBuilder": false,
-      "useDeferredTotals": false,
-      "useProblemCenter": false,
-      "manyToManyRelations": false,
       "useCheckFileContentMatchesExtension": false,
+      "manyToManyRelations": false,
       "useShareFiles": false,
-      "useLimeMarketing": false
+      "useProblemCenter": false,
+      "useLimeMarketing": false,
+      "useDeferredTotals": false
     }
   },
   "flags": {
@@ -2948,6 +2949,21 @@
         {
           "event": "added",
           "lime_crm": "3.184.0"
+        }
+      ]
+    },
+    "limepkgEmailUseNewMessageImport": {
+      "status": "active",
+      "current_default": true,
+      "added_in": {
+        "lime_crm": "3.185.0"
+      },
+      "default_true_since": {},
+      "removed_in": {},
+      "history": [
+        {
+          "event": "added",
+          "lime_crm": "3.185.0"
         }
       ]
     }

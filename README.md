@@ -1,6 +1,6 @@
 # Lime Feature Flags Registry
 
-*Last updated: 2026-12-15 00:25 UTC &nbsp;·&nbsp; 131 flags tracked*
+*Last updated: 2026-12-16 00:22 UTC &nbsp;·&nbsp; 132 flags tracked*
 
 Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-registry/)** to see exactly which flags apply to your installation.
 
@@ -12,6 +12,7 @@ Use the **[version lookup tool](https://lundalogik.github.io/lime-feature-flags-
 |------|----------|:-------:|-------------------|
 | `disable_salespipe` | lime-crm 2.4.1 | false | — |
 | `limepkgEmailEnableMessageIdIdentification` | lime-crm 2.1216.0 | true | lime-crm 2.1216.0 |
+| `limepkgEmailUseNewMessageImport` | lime-crm 3.185.0 | true | — |
 | `manyToManyRelations` | lime-crm 2.812.0 | false | — |
 | `useActivitityFileUploads` | — | true | lime-crm 2.842.0 |
 | `useActivityFileUploads` | lime-crm 2.800.0 | true | lime-crm 2.842.0 |
